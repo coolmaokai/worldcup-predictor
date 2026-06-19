@@ -1,0 +1,13 @@
+{
+  "_doc": "每日情报覆盖区 - 优先级高于 TEAM_DB 静态资料",
+  "_doc_en": "Daily brief overlay - higher priority than static TEAM_DB",
+  "updated": "2026-06-19",
+  "teams": {
+    "Mexico":         {"injuries": [], "form_override": null, "rank_delta": 0, "note": "东道主揭幕战气势拉满"},
+    "South Africa":   {"injuries": [], "form_override": null, "rank_delta": 0, "note": "时隔6年重返决赛圈"},
+    "Germany":        {"injuries": ["穆西亚拉 腰伤 50% 到位"], "form_override": null, "rank_delta": 0, "note": ""},
+    "Argentina":      {"injuries": [], "form_override": null, "rank_delta": 0, "note": "棅西体能管理是关键"}
+  },
+  "matches": {
+  }
+}

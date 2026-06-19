@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# ??????????????? repo?
+.api_cache/
+predictions_log.jsonl
+*.log
+
+# ?? / IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ????
+.venv/
+venv/
+
+# ??? EXE ? GitHub Releases
+*.exe
+
+# ????
+.workbuddy/
